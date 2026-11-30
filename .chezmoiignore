@@ -15,19 +15,6 @@ renovate.json
 !.config/zsh/.zshrc
 !.config/zsh/.zimrc
 
-# OpenCode: allow configuration files, not backups.
-.config/opencode/*
-!.config/opencode/cli.json
-!.config/opencode/opencode.json
-!.config/opencode/opencode.jsonc
-!.config/opencode/oh-my-opencode-slim.json
-
-# Claude Code: settings and the shared instructions directory.
-.config/claude/*
-!.config/claude/CLAUDE.md
-!.config/claude/settings.json
-!.config/claude/instructions
-
 # Antigravity CLI: ignore .gemini contents except the shared config files.
 .gemini/**/*
 !.gemini/config
@@ -37,6 +24,19 @@ renovate.json
 !.gemini/antigravity-cli
 !.gemini/antigravity-cli/settings.json
 !.gemini/antigravity-cli/statusline.py
+
+# Claude Code: settings and the shared instructions directory.
+.config/claude/*
+!.config/claude/CLAUDE.md
+!.config/claude/settings.json
+!.config/claude/instructions
+
+# OpenCode: allow configuration files, not backups.
+.config/opencode/*
+!.config/opencode/cli.json
+!.config/opencode/opencode.json
+!.config/opencode/opencode.jsonc
+!.config/opencode/oh-my-opencode-slim.json
 
 # Linux-only configs
 {{ if ne .chezmoi.os "linux" }}
