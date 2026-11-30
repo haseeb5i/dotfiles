@@ -120,6 +120,40 @@ def format_quota(quota: dict | None) -> str:
     return f"{GRAY}used{RESET} {color}{pct_used:.0f}%{RESET}{reset_str}"
 
 
+def _hindsight_brand() -> str:
+    """Render 'Hindsight' with the blue-to-teal gradient."""
+    start, end, word = (0, 116, 217), (0, 146, 150), "Hindsight"
+    out = []
+    for i, ch in enumerate(word):
+        t = i / (len(word) - 1)
+        r, g, b = (round(s + (e - s) * t) for s, e in zip(start, end))
+        out.append(f"\033[38;2;{r};{g};{b}m{ch}")
+    return "".join(out) + RESET
+
+
+def hindsight_part(cwd: str) -> str:
+    """Return Hindsight bank status in pure Python without spawning node."""
+    if not cwd:
+        return ""
+    cfg_path = os.path.expanduser("~/.hindsight/coding-agent.json")
+    try:
+        with open(cfg_path, encoding="utf-8") as f:
+            cfg = json.load(f)
+    except Exception:
+        return ""
+    if not isinstance(cfg, dict) or cfg.get("disabled"):
+        return ""
+
+    norm_cwd = os.path.realpath(cwd)
+    if cfg.get("optInOnly"):
+        opt_in = [os.path.realpath(os.path.expanduser(p)) for p in (cfg.get("optInPaths") or [])]
+        if not any(norm_cwd == p or norm_cwd.startswith(p + os.sep) for p in opt_in):
+            return ""
+
+    bank_id = f"coding-agent::{os.path.basename(norm_cwd) or 'default'}"
+    return f"{_hindsight_brand()} · {bank_id}"
+
+
 def build_statusline(data: dict) -> str:
     sep = f" {GRAY}│{RESET} "
     width = int(data.get("terminal_width") or 120)
@@ -168,6 +202,10 @@ def build_statusline(data: dict) -> str:
 
     if (data.get("sandbox") or {}).get("enabled"):
         parts.append(f"{GREEN}sandbox{RESET}")
+
+    hs = hindsight_part(cwd)
+    if hs:
+        parts.append(hs)
 
     line = sep.join(p for p in parts if p)
     while len(parts) > 2 and visible_len(line) > width:
