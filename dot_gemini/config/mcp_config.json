@@ -8,9 +8,10 @@
       ]
     },
     "hindsight": {
-      "command": "node",
+      "command": "sh",
       "args": [
-        "/Users/raven/.hindsight/coding-agents/dist/mcp-server.js"
+        "-c",
+        "exec node \"$HOME/.hindsight/coding-agents/dist/mcp-server.js\""
       ],
       "env": {
         "HINDSIGHT_MCP_HARNESS": "antigravity-cli"
