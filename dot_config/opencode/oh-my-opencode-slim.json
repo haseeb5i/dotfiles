@@ -1,38 +1,30 @@
 {
   "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
-  "preset": "openai",
+  "preset": "anthropic",
   "presets": {
     "openai": {
-      "orchestrator": { "model": "openai/gpt-6.2-sol", "variant": "medium", "skills": ["*"], "mcps": ["*", "!context7", "!gh_grep"] },
+      "orchestrator": { "model": "openai/gpt-6.2-sol", "variant": "medium", "skills": ["*"], "mcps": ["*"] },
       "oracle": { "model": "openai/gpt-6.2-astra", "variant": "high", "skills": ["simplify"], "mcps": ["codegraph"] },
       "explorer": { "model": "openai/gpt-6-luna", "variant": "low", "skills": [], "mcps": ["context7", "codegraph", "gh_grep"] },
       "designer": { "model": "openai/gpt-6.2-sol", "variant": "medium", "skills": [], "mcps": [] },
-      "fixer": { "model": "openai/gpt-6.1-terra", "variant": "low", "skills": [], "mcps": ["codegraph"] },
+      "fixer": { "model": "openai/gpt-6.1-terra", "variant": "medium", "skills": [], "mcps": ["codegraph"] },
       "council": { "model": "openai/gpt-6.2-sol", "variant": "high", "skills": [], "mcps": [] }
     },
     "anthropic": {
-      "orchestrator": { "model": "anthropic/claude-sonnet-5-5", "variant": "medium", "skills": ["*"], "mcps": ["*", "!context7", "!gh_grep"] },
+      "orchestrator": { "model": "anthropic/claude-sonnet-5-5", "variant": "medium", "skills": ["*"], "mcps": ["*"] },
       "oracle": { "model": "anthropic/claude-fable-5-2", "variant": "high", "skills": ["simplify"], "mcps": ["codegraph"] },
       "explorer": { "model": "anthropic/claude-haiku-5-5", "variant": "low", "skills": [], "mcps": ["context7", "codegraph", "gh_grep"] },
-      "designer": { "model": "anthropic/claude-sonnet-5-5", "variant": "medium", "skills": [], "mcps": [] },
+      "designer": { "model": "anthropic/claude-opus-5-5", "variant": "high", "skills": [], "mcps": [] },
       "fixer": { "model": "anthropic/claude-sonnet-5-5", "variant": "medium", "skills": [], "mcps": ["codegraph"] },
       "council": { "model": "anthropic/claude-opus-5-5", "variant": "high", "skills": [], "mcps": [] }
-    },
-    "opencode-go": {
-      "orchestrator": { "model": "opencode-go/minimax-m3", "variant": "thinking", "skills": ["*"], "mcps": ["*", "!context7", "!gh_grep"] },
-      "oracle": { "model": "opencode-go/qwen3.8-max", "variant": "xhigh", "skills": ["simplify"], "mcps": ["codegraph"] },
-      "explorer": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "high", "skills": [], "mcps": ["context7", "codegraph", "gh_grep"] },
-      "designer": { "model": "opencode-go/kimi-k2.7-code", "skills": [], "mcps": [] },
-      "fixer": { "model": "opencode-go/deepseek-v4.1-flash", "variant": "high", "skills": [], "mcps": ["codegraph"] },
-      "observer": { "model": "opencode-go/mimo-v2.5", "skills": [], "mcps": [] },
-      "council": { "model": "opencode-go/qwen3.8-max", "variant": "xhigh", "skills": [], "mcps": [] }
     }
   },
   "council": {
+    "default_preset": "fortydollars",
     "presets": {
-      "default": {
-        "alpha": { "model": "openai/gpt-6.2-astra", "variant": "high" },
-        "beta": { "model": "anthropic/claude-fable-5-2", "variant": "high" }
+      "fortydollars": {
+        "alpha": { "model": "openai/gpt-6.2-sol", "variant": "high" },
+        "beta": { "model": "anthropic/claude-opus-5-5", "variant": "high" }
       }
     }
   }

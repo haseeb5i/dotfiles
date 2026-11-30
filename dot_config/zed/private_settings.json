@@ -81,7 +81,8 @@
   "agent_servers": {
     "claude-acp": { "type": "registry" },
   },
-  "context_servers": {},
+  "context_servers": {
+  },
   "edit_predictions": {
     "mode": "subtle",
   },
