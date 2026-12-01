@@ -10,7 +10,7 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
+  "model": "sonnet",
   "hooks": {
     "PreToolUse": [
       {
@@ -77,14 +77,13 @@
     "code-review@claude-plugins-official": true,
     "context7@claude-plugins-official": true,
     "csharp-lsp@claude-plugins-official": true,
-    "plannotator@plannotator": true,
     "ponytail@ponytail": true,
     "typescript-lsp@claude-plugins-official": true,
-    "frontend-design@claude-plugins-official": true,
     "egm@egm": true,
     "cc-safety-net@cc-marketplace": true,
     "slack@anthropic-plugin-directory": true,
-    "context-mode@context-mode": true
+    "context-mode@context-mode": true,
+    "plannotator@plannotator": true
   },
   "extraKnownMarketplaces": {
     "plannotator": {
