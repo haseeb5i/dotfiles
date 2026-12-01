@@ -2,20 +2,18 @@
   "mcpServers": {
     "codegraph": {
       "command": "codegraph",
-      "args": [
-        "serve",
-        "--mcp"
-      ]
+      "args": ["serve", "--mcp"]
     },
     "hindsight": {
-      "command": "sh",
-      "args": [
-        "-c",
-        "exec node \"$HOME/.hindsight/coding-agents/dist/mcp-server.js\""
-      ],
+      "command": "node",
+      "args": ["~/.hindsight/coding-agents/dist/mcp-server.js"],
       "env": {
         "HINDSIGHT_MCP_HARNESS": "antigravity-cli"
       }
+    },
+    "plannotator-inbox": {
+      "command": "plannotator",
+      "args": ["inbox", "mcp"]
     }
   }
 }
