@@ -17,6 +17,10 @@ brew "tealdeer"
 brew "uutils-coreutils"
 brew "ugrep"
 
+if OS.linux?
+  brew "trash-cli"
+end
+
 if OS.mac?
   cask "caskhub"
   cask "iina"
@@ -41,8 +45,4 @@ if OS.mac?
   mas "WhatsApp", id: 310633997
   mas "Windows App", id: 1295203466
   mas "Xcode", id: 497799835
-end
-
-if OS.linux?
-  brew "trash-cli"
 end

@@ -10,7 +10,7 @@ rust = "latest"
 uv = "latest"
 
 azure-cli = { version = "latest", python = "3.14" }
-cloudflared = { version = "latest", os = ["macos"] }
+cloudflared = { version = "latest" }
 difftastic = "latest"
 fzf = "latest"
 lazygit = "latest"
@@ -18,7 +18,9 @@ neovim = "latest"
 podman-tui = "latest"
 usage = "latest"
 worktrunk = { version = "latest", workflow = "release.yaml" }
+tree-sitter = "latest"
 yt-dlp = "latest"
+superfile = "latest"
 
 antigravity-cli = "latest"
 claude = "latest"
@@ -34,18 +36,10 @@ rtk = "latest"
 "github:anomalyco/opentunnel" = "latest"
 "github:perplexityai/perplexity-cli" = { version = "latest", bin = "pplx" }
 "github:alltuner/mise-completions-sync" = "latest"
-superfile = "latest"
-tree-sitter = "latest"
 
 [bootstrap.packages]
 "brew-cask:font-caskaydia-cove-nerd-font" = "latest"
 "brew-cask:font-fira-code-nerd-font" = "latest"
-# Keep the native builds for media, App Store access, and containers.
-"brew:ffmpeg" = { os = "macos" }
-"brew:mas" = { os = "macos" }
-"brew:podman" = { os = "macos" }
-# Install into the Brew prefix so `brew services` can manage it.
-"brew:syncthing" = { os = "linux" }
 
 [hooks]
 postinstall = "misecompsync --shell zsh"
