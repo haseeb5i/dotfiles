@@ -1,5 +1,4 @@
 return {
-  { "tpope/vim-sleuth", event = "BufReadPre" }, -- maybe use builtin editorconfig
   {
     "MeanderingProgrammer/render-markdown.nvim",
     opts = {

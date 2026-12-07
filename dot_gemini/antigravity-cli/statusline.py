@@ -3,7 +3,6 @@
 import json
 import re
 import sys
-from pathlib import Path
 from subprocess import TimeoutExpired, run
 
 RESET, GRAY, RED, GREEN, YELLOW, MAGENTA, CYAN = (
@@ -117,14 +116,12 @@ def build(data: dict) -> str:
         )
     )
 
-    project = Path(ws.get("project_dir") or cwd).name
     agents = sum(s.get("status") == "running" for s in data.get("subagents") or [])
     tasks = data.get("task_count") or 0
     queued = data.get("pending_input_count") or 0
     extras = [
         p
         for p in (
-            project and f"{paint(RED, '❐')} {paint(GRAY, project)}",
             agents and paint(CYAN, f"agents:{agents}"),
             tasks and paint(CYAN, f"tasks:{tasks}"),
             queued and paint(YELLOW, f"queued:{queued}"),
