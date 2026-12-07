@@ -16,12 +16,17 @@ brew "dysk"
 brew "tealdeer"
 brew "uutils-coreutils"
 brew "ugrep"
+brew "mise"
+brew "podman-tui"
 
 if OS.linux?
   brew "trash-cli"
 end
 
 if OS.mac?
+  brew "ffmpeg"
+  brew "mas"
+  brew "podman"
   cask "caskhub"
   cask "iina"
   cask "anomalyco/tap/hex"
@@ -32,7 +37,6 @@ if OS.mac?
   cask "google-chrome"
   cask "herdr-app"
   cask "logseq"
-  cask "microsoft-azure-storage-explorer"
   cask "obs"
   cask "rex-app"
   cask "spotify"
