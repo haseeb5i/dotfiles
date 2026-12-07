@@ -26,19 +26,21 @@ if OS.mac?
   cask "iina"
   cask "anomalyco/tap/hex"
   cask "breaktimer"
+  cask "dbgate"
   cask "discord"
   cask "firefox"
-  cask "ghostty"
   cask "google-chrome"
   cask "herdr-app"
   cask "logseq"
+  cask "microsoft-azure-storage-explorer"
+  cask "obs"
+  cask "rex-app"
   cask "spotify"
   cask "syncthing-app"
   cask "vorssaint"
   cask "zed"
   cask "zoom"
   mas "MacDroid", id: 1476545828
-  mas "Microsoft Outlook", id: 985367838
   mas "Slack", id: 803453959
   mas "Tailscale", id: 1475387142
   mas "Telegram", id: 747648890

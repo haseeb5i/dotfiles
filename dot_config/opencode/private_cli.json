@@ -1,5 +1,5 @@
 {
-  "plugins": ["opencode-vim@latest", "./herdr-opencode"],
+  "plugins": ["opencode-vim@latest"],
   "theme": {
     "name": "system"
   },

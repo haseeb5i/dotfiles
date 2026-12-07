@@ -11,7 +11,7 @@ Host pc
 Host pc-warp
     HostName ssh-pc.ravennest.link
     User haseeb
-    ProxyCommand /opt/homebrew/bin/cloudflared access ssh --hostname %h
+    ProxyCommand cloudflared access ssh --hostname %h
 
 Host wsl
     ProxyJump pc
