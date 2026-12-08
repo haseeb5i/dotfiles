@@ -1,0 +1,12 @@
+font-family = "FiraCode Nerd Font"
+font-size = 12
+adjust-cell-height = 15%
+
+# light -> Xcode Light, Modus Operandi [Tinted], Flexoki Light
+# dark -> Dracula, TokyoNight, Gruvbox Dark, Flexoki Dark
+theme = dark:Dracula,light:Rose Pine Dawn
+
+background-opacity = 0.95
+background-blur = true
+
+keybind = ctrl+enter=unbind

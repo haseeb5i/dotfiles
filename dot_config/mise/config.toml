@@ -1,3 +1,7 @@
+[bootstrap.packages]
+"brew-cask:font-caskaydia-cove-nerd-font" = "latest"
+"brew-cask:font-fira-code-nerd-font" = "latest"
+
 [tools]
 bun = "latest"
 dotnet = "latest"
@@ -10,7 +14,7 @@ rust = "latest"
 uv = "latest"
 
 azure-cli = { version = "latest", python = "3.14" }
-cloudflared = { version = "latest" }
+cloudflared = "latest"
 difftastic = "latest"
 fzf = "latest"
 lazygit = "latest"
@@ -29,16 +33,10 @@ opencode = "latest"
 rtk = "latest"
 "npm:ccstatusline" = "2.2.34"
 "npm:dev-browser" = "latest"
-"npm:typescript" = "latest"
-"npm:typescript-language-server" = "latest"
 
 "github:anomalyco/opentunnel" = "latest"
 "github:perplexityai/perplexity-cli" = { version = "latest", bin = "pplx" }
 "github:alltuner/mise-completions-sync" = "latest"
-
-[bootstrap.packages]
-"brew-cask:font-caskaydia-cove-nerd-font" = "latest"
-"brew-cask:font-fira-code-nerd-font" = "latest"
 
 [hooks]
 postinstall = "misecompsync --shell zsh"
