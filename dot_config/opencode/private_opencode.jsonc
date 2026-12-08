@@ -6,7 +6,8 @@
     "@plannotator/opencode",
     "cc-safety-net@latest",
     "oh-my-opencode-slim",
-    "context-mode"
+    "context-mode",
+    "../../.hindsight/coding-agents"
   ],
   "instructions": [
     "~/.config/claude/instructions/code-standards.md",
@@ -33,7 +34,4 @@
       },
     },
   },
-  "plugin": [
-    "/Users/raven/.hindsight/coding-agents"
-  ]
 }
