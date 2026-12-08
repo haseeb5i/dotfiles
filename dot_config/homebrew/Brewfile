@@ -35,7 +35,6 @@ if OS.mac?
   cask "discord"
   cask "firefox"
   cask "google-chrome"
-  cask "herdr-app"
   cask "logseq"
   cask "obs"
   cask "rex-app"
