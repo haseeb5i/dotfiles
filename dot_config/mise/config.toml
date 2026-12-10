@@ -32,9 +32,9 @@ codegraph = "latest"
 opencode = "latest"
 rtk = "latest"
 "npm:ccstatusline" = "2.2.34"
-"npm:dev-browser" = "latest"
 
 "github:anomalyco/opentunnel" = "latest"
+"github:Dicklesworthstone/destructive_command_guard" = { version = "latest", bin = "dcg" }
 "github:perplexityai/perplexity-cli" = { version = "latest", bin = "pplx" }
 "github:alltuner/mise-completions-sync" = "latest"
 

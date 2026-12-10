@@ -4,7 +4,6 @@
   "plugins": [
     "@dietrichgebert/ponytail",
     "@plannotator/opencode",
-    "cc-safety-net@latest",
     "oh-my-opencode-slim",
     "context-mode",
     "{env:HOME}/.hindsight/coding-agents"

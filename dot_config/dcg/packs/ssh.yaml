@@ -1,0 +1,14 @@
+schema_version: 1
+id: local.ssh
+name: SSH directory
+version: 1.0.0
+description: Blocks shell commands that touch the ~/.ssh directory (keys, config, known_hosts).
+keywords:
+  - .ssh
+destructive_patterns:
+  - name: ssh-dir
+    pattern: '(?<![\w-])\.ssh\b'
+    severity: critical
+    description: Commands that read or change ~/.ssh are blocked; it holds private keys and host config.
+    explanation: |
+      Use the ssh aliases as written (for example `ssh macbook`) instead of reading ~/.ssh.

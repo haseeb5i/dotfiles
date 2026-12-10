@@ -2,6 +2,7 @@
   "cleanupPeriodDays": 365,
   "env": {
     "DISABLE_TELEMETRY": "1",
+    "DISABLE_AUTOUPDATER": "1",
     "ENABLE_CLAUDEAI_MCP_SERVERS": "false"
   },
   "permissions": {
@@ -13,6 +14,15 @@
   "model": "opus",
   "hooks": {
     "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Monitor",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/raven/.local/share/mise/installs/github-dicklesworthstone-destructive-command-guard/latest/dcg"
+          }
+        ]
+      },
       {
         "matcher": "Bash",
         "hooks": [
@@ -79,7 +89,6 @@
     "ponytail@ponytail": true,
     "typescript-lsp@claude-plugins-official": true,
     "egm@egm": true,
-    "cc-safety-net@cc-marketplace": true,
     "slack@anthropic-plugin-directory": true,
     "context-mode@context-mode": true,
     "plannotator@plannotator": true
@@ -101,12 +110,6 @@
       "source": {
         "source": "github",
         "repo": "google/elephant-goldfish-model"
-      }
-    },
-    "cc-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "kenryu42/cc-marketplace"
       }
     },
     "context-mode": {
