@@ -32,6 +32,14 @@
           "Authorization": "Bearer {env:CONTEXT7_API_KEY}",
         },
       },
+      "browse": {
+        "type": "local",
+        "command": ["browse", "mcp"],
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      },
     },
   },
 }

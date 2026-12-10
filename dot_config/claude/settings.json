@@ -32,6 +32,15 @@
             "timeout": 30
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
       }
     ],
     "UserPromptSubmit": [
@@ -113,6 +122,7 @@
       "effortLevel": "medium"
     }
   },
+  "autoCompactWindow": 350000,
   "pluginConfigs": {
     "ponytail@ponytail": {
       "options": {
@@ -140,6 +150,5 @@
       "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries `prod` or `production` as a whole word or name segment"
     ]
   },
-  "voiceEnabled": true,
-  "autoCompactWindow": 350000
+  "voiceEnabled": true
 }
