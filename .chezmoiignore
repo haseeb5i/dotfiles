@@ -26,10 +26,10 @@ renovate.json
 !.gemini/antigravity-cli/statusline.py
 
 # Claude Code: settings and the shared instructions directory.
-.config/claude/*
-!.config/claude/CLAUDE.md
-!.config/claude/settings.json
-!.config/claude/instructions
+.claude/*
+!.claude/CLAUDE.md
+!.claude/settings.json
+!.claude/instructions
 
 # OpenCode: allow configuration files, not backups.
 .config/opencode/*

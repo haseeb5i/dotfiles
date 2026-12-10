@@ -9,6 +9,6 @@ In repositories indexed by CodeGraph (a `.codegraph/` directory exists at the re
 If there is no `.codegraph/` directory, skip CodeGraph entirely — indexing is the user's decision.
 <!-- CODEGRAPH_END -->
 
-@[code-standards](~/.config/claude/instructions/code-standards.md)
-@[machines](~/.config/claude/instructions/machines.md)
-@[n3o-team](~/.config/claude/instructions/n3o-team.md)
+@[code-standards](~/.claude/instructions/code-standards.md)
+@[machines](~/.claude/instructions/machines.md)
+@[n3o-team](~/.claude/instructions/n3o-team.md)

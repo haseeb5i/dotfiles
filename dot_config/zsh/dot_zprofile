@@ -58,7 +58,6 @@ export WGETRC="$XDG_CONFIG_HOME/wgetrc"
 
 # AI
 export AIDER_CONFIG="$XDG_CONFIG_HOME/aider/aider.conf.yml"
-export CLAUDE_CONFIG_DIR="$XDG_CONFIG_HOME/claude"
 export CLAUDE_MEM_DATA_DIR="$XDG_DATA_HOME/claude-mem"
 export CONTEXT_MODE_DATA_DIR="$XDG_DATA_HOME/context-mode"
 export HERMES_HOME="$XDG_DATA_HOME/hermes"

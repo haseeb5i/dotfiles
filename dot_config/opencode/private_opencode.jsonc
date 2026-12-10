@@ -9,9 +9,9 @@
     "{env:HOME}/.hindsight/coding-agents"
   ],
   "instructions": [
-    "~/.config/claude/instructions/code-standards.md",
-    "~/.config/claude/instructions/machines.md",
-    "~/.config/claude/instructions/n3o-team.md",
+    "~/.claude/instructions/code-standards.md",
+    "~/.claude/instructions/machines.md",
+    "~/.claude/instructions/n3o-team.md",
   ],
   "lsp": true,
   "websearch": { "provider": "exa" },
