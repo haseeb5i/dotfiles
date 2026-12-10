@@ -105,6 +105,7 @@ if [[ "$OSTYPE" == darwin* ]]; then
   export ANDROID_HOME="$HOME/Library/Android/sdk"
 fi
 export ANDROID_USER_HOME="$XDG_DATA_HOME/android"
+export ANDROID_EMULATOR_HOME="$ANDROID_USER_HOME"
 export GRADLE_USER_HOME="$XDG_DATA_HOME"/gradle
 path=(
   $ANDROID_HOME/emulator
