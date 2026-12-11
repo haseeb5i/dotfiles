@@ -34,6 +34,7 @@ if OS.mac?
   cask "firefox"
   cask "google-chrome"
   cask "logseq"
+  cask "netnewswire"
   cask "rex-app"
   cask "spotify"
   cask "syncthing-app"

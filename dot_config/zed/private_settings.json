@@ -7,7 +7,7 @@
   "ui_font_size": 17.0,
   "cli_default_open_behavior": "new_window",
   "theme": {
-    "light": "Flexoki Light",
+    "light": "One Light",
     "dark": "Gruvbox Dark",
   },
 
@@ -18,12 +18,6 @@
     "quick_actions": false,
   },
   "use_smartcase_search": true,
-
-  // Panels
-  "project_panel": { "dock": "left" },
-  "outline_panel": { "dock": "left" },
-  "collaboration_panel": { "dock": "left" },
-  "git_panel": { "dock": "left" },
 
   // Vim
   "vim_mode": true,
@@ -70,8 +64,6 @@
   // AI: agent panel
   "disable_ai": false,
   "agent": {
-    "dock": "right",
-    "threads_sidebar": { "position": "right" },
     "expand_edit_card": false,
     "expand_terminal_card": false,
     "sandbox_permissions": {
@@ -79,7 +71,10 @@
     },
   },
   "agent_servers": {
-    "claude-acp": { "type": "registry" },
+    "claude-acp": { "default_config_options": {
+                          "model": "sonnet"
+                    },
+                    "type": "registry" },
   },
   "context_servers": {
   },

@@ -33,6 +33,7 @@ return {
       picker = {
         sources = {
           explorer = {
+            layout = {preset="right" },
             hidden = true,
             ignored = true,
             exclude = { ".git", "node_modules" },

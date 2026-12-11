@@ -1,53 +1,26 @@
-# Repository files and Finder metadata
 AGENTS.md
 README.md
 renovate.json
 **/.DS_Store
 
-# Zed: keep local conversations and prompts out of chezmoi.
+# Zed
 .config/zed/conversations/*
 .config/zed/prompts/*
 
-# Zsh: startup files only.
+# Zsh
 .config/zsh/*
 !.config/zsh/.zprofile
 !.config/zsh/.zshenv
 !.config/zsh/.zshrc
 !.config/zsh/.zimrc
 
-# Antigravity CLI: ignore .gemini contents except the shared config files.
-.gemini/**/*
-!.gemini/config
-!.gemini/config/AGENTS.md
-!.gemini/config/config.json
-!.gemini/config/mcp_config.json
-!.gemini/antigravity-cli
-!.gemini/antigravity-cli/settings.json
-!.gemini/antigravity-cli/statusline.py
-
-# Claude Code: settings and the shared instructions directory.
-.claude/*
-!.claude/CLAUDE.md
-!.claude/settings.json
-!.claude/instructions
-
-# OpenCode: allow configuration files, not backups.
-.config/opencode/*
-!.config/opencode/AGENTS.md
-!.config/opencode/cli.json
-!.config/opencode/opencode.json
-!.config/opencode/opencode.jsonc
-!.config/opencode/oh-my-opencode-slim.json
-
-# Linux-only configs
+# Linux-only
 {{ if ne .chezmoi.os "linux" }}
-.config/btop
-.config/fusuma
 .config/environment.d
 .config/systemd
 {{ end }}
 
-# macOS-only configs
+# macOS-only
 {{ if ne .chezmoi.os "darwin" }}
 .config/vorssaint
 Library
