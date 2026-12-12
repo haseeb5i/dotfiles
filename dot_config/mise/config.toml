@@ -3,23 +3,22 @@
 "brew-cask:font-fira-code-nerd-font" = "latest"
 
 [tools]
-bun = "latest"
-dotnet = "latest"
-go = "latest"
-node = "lts"
-pnpm = "latest"
-python = "latest"
-ruby = "3.3"
-rust = "latest"
-uv = "latest"
+bun = "1.4.5"
+dotnet = "11.0.101"
+go = "1.27.5"
+node = "26.15.0"
+pnpm = "12.29.0"
+python = "3.15.3"
+ruby = "4.0.10"
+rust = "1.100.1"
+uv = "0.13.14"
 
-azure-cli = { version = "latest", python = "3.14" }
+azure-cli = { version = "2.94.1", python = "3.14" }
 cloudflared = "latest"
 difftastic = "latest"
 fzf = "latest"
 lazygit = "latest"
 neovim = "latest"
-podman-tui = "latest"
 usage = "latest"
 worktrunk = { version = "latest", workflow = "release.yaml" }
 tree-sitter = "latest"
@@ -43,6 +42,7 @@ postinstall = "misecompsync --shell zsh"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
+minimum_release_age = "12h"
 
 [settings.ruby]
 compile = false

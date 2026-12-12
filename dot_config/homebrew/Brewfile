@@ -29,10 +29,9 @@ if OS.mac?
   brew "podman"
   cask "iina"
   cask "anomaly-hex"
+  cask "brave-browser"
   cask "dbgate"
   cask "discord"
-  cask "firefox"
-  cask "google-chrome"
   cask "logseq"
   cask "netnewswire"
   cask "rex-app"
@@ -41,7 +40,6 @@ if OS.mac?
   cask "vorssaint"
   cask "zed"
   cask "zoom"
-  mas "MacDroid", id: 1476545828
   mas "Slack", id: 803453959
   mas "Tailscale", id: 1475387142
   mas "Telegram", id: 747648890

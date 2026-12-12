@@ -1,39 +1,37 @@
 {
   // Appearance
   "buffer_font_family": "FiraCode Nerd Font",
-  "agent_buffer_font_size": 14.0,
-  "buffer_font_size": 16.0,
-  "git_commit_buffer_font_size": 15.0,
+  "buffer_font_size": 15.0,
   "ui_font_size": 17.0,
   "cli_default_open_behavior": "new_window",
   "theme": {
     "light": "One Light",
-    "dark": "Gruvbox Dark",
+    "dark": "Gruvbox Dark"
   },
 
   // Editor
   "format_on_save": "off",
   "scrollbar": { "show": "never" },
   "toolbar": {
-    "quick_actions": false,
+    "quick_actions": false
   },
   "use_smartcase_search": true,
 
   // Vim
   "vim_mode": true,
   "vim": {
-    "toggle_relative_line_numbers": true,
+    "toggle_relative_line_numbers": true
   },
   "vertical_scroll_margin": 4,
   "tab_size": 2,
   "which_key": {
     "enabled": true,
-    "delay_ms": 250,
+    "delay_ms": 250
   },
 
   // Git
   "git": {
-    "inline_blame": { "enabled": false },
+    "inline_blame": { "enabled": false }
   },
 
   // Terminal
@@ -44,21 +42,21 @@
     "vtsls": {
       "settings": {
         "typescript": {
-          "updateImportsOnFileMove": { "enabled": "always" },
+          "updateImportsOnFileMove": { "enabled": "always" }
         },
         "javascript": {
-          "updateImportsOnFileMove": { "enabled": "always" },
-        },
+          "updateImportsOnFileMove": { "enabled": "always" }
+        }
       },
-      "enable_lsp_tasks": true,
-    },
+      "enable_lsp_tasks": true
+    }
   },
 
   // Extensions
   "auto_install_extensions": {
     "html": true,
     "prisma": true,
-    "sql": true,
+    "sql": true
   },
 
   // AI: agent panel
@@ -67,22 +65,23 @@
     "expand_edit_card": false,
     "expand_terminal_card": false,
     "sandbox_permissions": {
-      "allow_unsandboxed": true,
-    },
+      "allow_unsandboxed": true
+    }
   },
   "agent_servers": {
-    "claude-acp": { "default_config_options": {
-                          "model": "sonnet"
-                    },
-                    "type": "registry" },
+    "claude-acp": {
+      "default_config_options": {
+        "model": "sonnet"
+      },
+      "type": "registry"
+    }
   },
-  "context_servers": {
-  },
+  "context_servers": {},
   "edit_predictions": {
-    "mode": "subtle",
+    "mode": "subtle"
   },
   "language_models": {},
 
   // Telemetry
-  "telemetry": { "metrics": false },
+  "telemetry": { "metrics": false }
 }
