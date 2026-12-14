@@ -57,6 +57,7 @@ export SQLITE_HISTORY="$XDG_STATE_HOME/sqlite_history"
 export WGETRC="$XDG_CONFIG_HOME/wgetrc"
 
 # AI
+# Claude Code and Codex use their default directories in the home directory.
 export AIDER_CONFIG="$XDG_CONFIG_HOME/aider/aider.conf.yml"
 export CLAUDE_MEM_DATA_DIR="$XDG_DATA_HOME/claude-mem"
 export CONTEXT_MODE_DATA_DIR="$XDG_DATA_HOME/context-mode"

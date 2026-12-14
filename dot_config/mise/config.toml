@@ -27,6 +27,7 @@ superfile = "latest"
 
 antigravity-cli = "latest"
 claude = "latest"
+codex = "latest"
 codegraph = "latest"
 opencode = "latest"
 rtk = "latest"
