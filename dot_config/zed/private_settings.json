@@ -5,7 +5,7 @@
   "ui_font_size": 17.0,
   "cli_default_open_behavior": "new_window",
   "theme": {
-    "light": "One Light",
+    "light": "Flexoki Light",
     "dark": "Gruvbox Dark"
   },
 
@@ -77,9 +77,7 @@
     }
   },
   "context_servers": {},
-  "edit_predictions": {
-    "mode": "subtle"
-  },
+  "edit_predictions": { "mode": "subtle" },
   "language_models": {},
 
   // Telemetry

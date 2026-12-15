@@ -30,8 +30,8 @@ gui:
 quitOnTopLevelReturn: false
 reporting: "off"
 startupPopupVersion: 1
-
 git:
-  paging:
-    colorArg: always
-    externalDiffCommand: difft --color=always
+  diffRenderers:
+    - colorArg: always
+      command: difft --color=always
+      type: extDiff
