@@ -18,37 +18,32 @@ brew "ugrep"
 brew "mise"
 brew "podman-tui"
 
-if OS.linux?
-  brew "trash-cli"
-end
-
-if OS.mac?
-  brew "ffmpeg"
-  brew "mas"
-  brew "podman"
-  cask "iina"
-  cask "anomalyco/tap/hex"
-  cask "brave-browser"
-  cask "dbgate"
-  cask "floe"
-  cask "discord"
-  cask "logseq"
-  cask "netnewswire"
-  cask "rex-app"
-  cask "spotify"
-  cask "syncthing-app"
-  cask "vorssaint"
-  cask "zed"
-  cask "zoom"
-  cask "microsoft-azure-storage-explorer"
-  cask "open-design"
-  cask "punkto"
-  cask "t3-code"
-  cask "tailscale-app"
-  cask "yagizdo/tap/standlock"
-  mas "Slack", id: 803453959
-  mas "Telegram", id: 747648890
-  mas "WhatsApp", id: 310633997
-  mas "Windows App", id: 1295203466
-  mas "Xcode", id: 497799835
-end
+brew "ffmpeg"
+brew "mas"
+brew "podman"
+cask "iina"
+cask "anomalyco/tap/hex"
+cask "brave-browser"
+cask "dbgate"
+cask "floe"
+cask "discord"
+cask "logseq"
+cask "microsoft-teams" if `scutil --get LocalHostName`.strip == "n3o-macmini"
+cask "netnewswire"
+cask "rex-app"
+cask "spotify"
+cask "syncthing-app"
+cask "vorssaint"
+cask "zed"
+cask "zoom"
+cask "microsoft-azure-storage-explorer"
+cask "open-design"
+cask "punkto"
+cask "t3-code"
+cask "tailscale-app"
+cask "yagizdo/tap/standlock"
+mas "Slack", id: 803453959
+mas "Telegram", id: 747648890
+mas "WhatsApp", id: 310633997
+mas "Windows App", id: 1295203466
+mas "Xcode", id: 497799835
