@@ -19,7 +19,7 @@ Host macbook
     User raven
 
 Host mini
-    HostName n3os-mac-mini.tail211f3.ts.net
+    HostName n3os-mac-mini-1.tail211f3.ts.net
     User raven
 
 Host macbook mini pc wsl
