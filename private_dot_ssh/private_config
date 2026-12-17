@@ -1,7 +1,5 @@
 Host github.com
     User git
-    HostName github.com
-    ServerAliveInterval 30
     IdentityFile ~/.ssh/github
 
 Host pc
@@ -9,8 +7,7 @@ Host pc
     User haseeb
 
 Host wsl
-    ProxyJump pc
-    HostName 127.0.0.1
+    HostName n3o-pc1.tail211f3.ts.net
     Port 2222
     User raven
 
@@ -29,4 +26,3 @@ Host macbook mini pc wsl
     ControlPath ~/.ssh/cm-%C
     ControlPersist 10m
     ServerAliveInterval 15
-    ServerAliveCountMax 3

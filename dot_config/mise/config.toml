@@ -24,6 +24,7 @@ worktrunk = { version = "latest", workflow = "release.yaml" }
 tree-sitter = "latest"
 yt-dlp = "latest"
 superfile = "latest"
+bottom = "latest"
 
 antigravity-cli = "latest"
 claude = "latest"
