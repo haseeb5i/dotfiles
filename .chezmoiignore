@@ -17,6 +17,7 @@ renovate.json
 # Linux-only
 {{ if ne .chezmoi.os "linux" }}
 .config/environment.d
+.config/ghostty
 .config/systemd
 {{ end }}
 

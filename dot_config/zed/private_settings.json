@@ -10,6 +10,9 @@
   },
 
   // Editor
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true
+  },
   "format_on_save": "off",
   "scrollbar": { "show": "never" },
   "toolbar": {

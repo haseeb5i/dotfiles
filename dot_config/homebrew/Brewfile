@@ -1,5 +1,4 @@
 # install with: brew bundle --file ~/.config/homebrew/Brewfile
-# Shared CLI tools from https://docs.getaurora.dev/guides/aurora-cli/
 brew "atuin"
 brew "bat"
 brew "direnv"
@@ -28,7 +27,7 @@ if OS.mac?
   brew "mas"
   brew "podman"
   cask "iina"
-  cask "anomaly-hex"
+  cask "anomalyco/tap/hex"
   cask "brave-browser"
   cask "dbgate"
   cask "discord"
@@ -40,8 +39,12 @@ if OS.mac?
   cask "vorssaint"
   cask "zed"
   cask "zoom"
+  cask "microsoft-azure-storage-explorer"
+  cask "open-design"
+  cask "t3-code"
+  cask "tailscale-app"
+  cask "yagizdo/tap/standlock"
   mas "Slack", id: 803453959
-  mas "Tailscale", id: 1475387142
   mas "Telegram", id: 747648890
   mas "WhatsApp", id: 310633997
   mas "Windows App", id: 1295203466
