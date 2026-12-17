@@ -15,7 +15,7 @@ Host wsl
     User raven
 
 Host macbook
-    HostName haseebs-macbook-pro.tail211f3.ts.net
+    HostName haseebs-macbook-pro-1.tail211f3.ts.net
     User raven
 
 Host mini
