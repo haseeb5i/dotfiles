@@ -9,6 +9,7 @@ export XDG_STATE_HOME="$HOME/.local/state"
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
 
 [[ "$OSTYPE" == linux* ]] && export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/podman/podman.sock"
+export DECEPTICON_CONTAINER_RUNTIME=podman
 
 # Ensure every non-login shell has the same environment as a login shell, unless it inherited it.
 if [[ -z "$ZPROFILE_LOADED" && ! -o LOGIN && -s "$ZDOTDIR/.zprofile" ]]; then
