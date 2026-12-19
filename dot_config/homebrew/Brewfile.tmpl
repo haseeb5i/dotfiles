@@ -23,7 +23,6 @@ cask "anomalyco/tap/hex", trusted: true
 cask "ardia-browser/tap/ardia", trusted: true
 cask "iina"
 cask "logseq"
-cask "netnewswire"
 cask "orbstack"
 cask "punkto"
 cask "rex-app"
@@ -36,6 +35,7 @@ cask "zed"
 
 {{- if eq .chezmoi.hostname "haseebs-macbook-pro" }}
 cask "microsoft-azure-storage-explorer"
+cask "netnewswire"
 cask "open-design"
 cask "microsoft-teams"
 cask "tailscale-app"
@@ -47,6 +47,8 @@ cask "zoom"
 brew "tailscale"
 {{- end }}
 
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Slack", id: 803453959
 mas "WhatsApp", id: 310633997
 mas "Windows App", id: 1295203466
