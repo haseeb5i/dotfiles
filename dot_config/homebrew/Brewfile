@@ -19,10 +19,8 @@ brew "uutils-coreutils"
 brew "yq"
 brew "zoxide"
 
-cask "anomalyco/tap/hex"
-cask "brave-browser"
-cask "discord"
-cask "floe"
+cask "anomalyco/tap/hex", trusted: true
+cask "ardia-browser/tap/ardia", trusted: true
 cask "iina"
 cask "logseq"
 cask "microsoft-azure-storage-explorer"
@@ -42,7 +40,6 @@ cask "zed"
 cask "zoom"
 
 mas "Slack", id: 803453959
-mas "Telegram", id: 747648890
 mas "WhatsApp", id: 310633997
 mas "Windows App", id: 1295203466
 mas "Xcode", id: 497799835
