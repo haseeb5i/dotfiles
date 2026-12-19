@@ -23,10 +23,7 @@ cask "anomalyco/tap/hex", trusted: true
 cask "ardia-browser/tap/ardia", trusted: true
 cask "iina"
 cask "logseq"
-cask "microsoft-azure-storage-explorer"
-cask "microsoft-teams"
 cask "netnewswire"
-cask "open-design"
 cask "orbstack"
 cask "punkto"
 cask "rex-app"
@@ -35,9 +32,20 @@ cask "syncthing-app"
 cask "t3-code"
 cask "tablepro"
 cask "vorssaint"
-cask "yagizdo/tap/standlock"
 cask "zed"
+
+{{- if eq .chezmoi.hostname "haseebs-macbook-pro" }}
+cask "microsoft-azure-storage-explorer"
+cask "open-design"
+cask "microsoft-teams"
+cask "tailscale-app"
+cask "yagizdo/tap/standlock", trusted: true
 cask "zoom"
+{{- end }}
+
+{{- if eq .chezmoi.hostname "n3os-mac-mini" }}
+brew "tailscale"
+{{- end }}
 
 mas "Slack", id: 803453959
 mas "WhatsApp", id: 310633997
