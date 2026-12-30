@@ -41,8 +41,8 @@ defaults write com.apple.WindowManager HideDesktop -bool true
 defaults write com.apple.Spotlight PasteboardHistoryEnabled -bool false
 
 # Screenshots
-mkdir -p "$HOME/Pictures/Screenshots"
-defaults write com.apple.screencapture location -string "$HOME/Pictures/Screenshots"
+mkdir -p "$HOME/Pictures"
+defaults write com.apple.screencapture location -string "$HOME/Pictures"
 
 killall Finder Dock SystemUIServer 2>/dev/null || true
 echo "Done. Log out and back in for keyboard and trackpad changes."

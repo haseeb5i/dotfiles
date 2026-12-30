@@ -35,6 +35,7 @@ rtk = "latest"
 "npm:ccstatusline" = "2.2.34"
 
 "github:anomalyco/opentunnel" = "latest"
+"github:Dicklesworthstone/destructive_command_guard" = "latest"
 "github:alltuner/mise-completions-sync" = "latest"
 "github:protonpass/pass-cli" = "latest"
 "github:perplexityai/perplexity-cli" = "latest"
