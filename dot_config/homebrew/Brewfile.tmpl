@@ -33,18 +33,18 @@ cask "tablepro"
 cask "vorssaint"
 cask "zed"
 
+{{- if eq .chezmoi.hostname "n3os-mac-mini" }}
+brew "tailscale"
+{{- end }}
+
 {{- if eq .chezmoi.hostname "haseebs-macbook-pro" }}
-cask "breaktimer"
+cask "yagizdo/tap/standlock"
 cask "microsoft-azure-storage-explorer"
 cask "netnewswire"
 cask "open-design"
 cask "microsoft-teams"
 cask "tailscale-app"
 cask "zoom"
-{{- end }}
-
-{{- if eq .chezmoi.hostname "n3os-mac-mini" }}
-brew "tailscale"
 {{- end }}
 
 mas "Numbers", id: 361304891

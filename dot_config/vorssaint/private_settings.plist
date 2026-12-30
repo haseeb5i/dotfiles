@@ -778,7 +778,7 @@
 		<key>notchAgentsClaude</key>
 		<true/>
 		<key>notchAgentsCodex</key>
-		<true/>
+		<false/>
 		<key>notchAgentsCopilot</key>
 		<true/>
 		<key>notchAgentsCursor</key>

@@ -3,7 +3,6 @@
 "brew-cask:font-fira-code-nerd-font" = "latest"
 
 [tools]
-postgres = "19.0"
 bun = "1.4.5"
 dotnet = "10.0.405"
 go = "1.27.5"
@@ -15,31 +14,31 @@ rust = "1.100.1"
 uv = "0.13.14"
 
 azure-cli = { version = "2.94.1", python = "3.14" }
+bottom = "latest"
 cloudflared = "latest"
 difftastic = "latest"
 fzf = "latest"
 lazygit = "latest"
 neovim = "latest"
+postgres = "19.0"
+superfile = "latest"
+tree-sitter = "latest"
 usage = "latest"
 worktrunk = { version = "latest", workflow = "release.yaml" }
-tree-sitter = "latest"
 yt-dlp = "latest"
-superfile = "latest"
-bottom = "latest"
 
 antigravity-cli = "latest"
 claude = "latest"
-codex = "latest"
 codegraph = "latest"
 opencode = "latest"
 rtk = "latest"
 "npm:ccstatusline" = "2.2.34"
 
 "github:anomalyco/opentunnel" = "latest"
-"github:protonpass/pass-cli" = "latest"
 "github:Dicklesworthstone/destructive_command_guard" = "latest"
-"github:perplexityai/perplexity-cli" = "latest"
 "github:alltuner/mise-completions-sync" = "latest"
+"github:protonpass/pass-cli" = "latest"
+"github:perplexityai/perplexity-cli" = "latest"
 
 [hooks]
 postinstall = "misecompsync --shell zsh"
